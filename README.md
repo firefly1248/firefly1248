@@ -7,6 +7,7 @@ I build reproducible causal-inference and benchmarking projects, and write up wh
 
 ### Causal inference
 
+- [hybrid-causal-inference](https://github.com/firefly1248/hybrid-causal-inference) - effect of hybrid powertrains on fuel use from ~50k EPA vehicles. Nine estimators (AIPW, DML with CatBoost, IPW, overlap weights, within-model twins) agree on -0.85 to -0.90 gal/100mi (about -17%), and it holds under placebo, negative-control, and E-value checks.
 - [causal-inference-for-llm-rollouts](https://github.com/firefly1248/causal-inference-for-llm-rollouts) - causal inference for staged and opt-in LLM rollouts. Synthetic control, difference-in-differences, propensity scores, regression discontinuity, and cluster randomization, each taken from a naive baseline to clustered standard errors, placebo tests, and sensitivity checks.
 - [twfe_dml_demo_with_tuning](https://github.com/firefly1248/twfe_dml_demo_with_tuning) - TWFE plus Double Machine Learning on a synthetic 240k-row panel. Recovers the true effect (theta = 1.0) only after the quadratic basis is built before entity demeaning; Optuna tunes the nuisance models under R-loss and DR-loss.
 
